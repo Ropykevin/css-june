@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .main{
+            background-color: red;
+            height: 500px;
+            position: relative;
+        }
+        .main img{
+            width: 200px;
+        }
+        .abs5{
+            position: absolute;
+            right: 0;
+            bottom: 0;
+        }
+        .abs4{
+            position: absolute;
+            top: 0;
+            right: 0;
+        }
+        .abs2{
+            position: absolute;
+            bottom: 0;
+        }
+        .abs3{
+            position: absolute;
+            left: 40%;
+            top: 40%;
+        }
+        .abs1{
+            position: absolute;
+            top: 0;
+        }
+        .fx{
+            background-color: black;
+            color: white;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="fx">
+        <h1>fixed element</h1>
+    </div>
+    <div class="main">
+        <div class="abs1">
+            <img src="back.avif" alt="">
+        </div>
+        <div class="abs2">
+            <img src="blue.jpg" alt="">
+        </div>
+        <div class="abs3">
+            <img src="back.avif" alt="">
+        </div>
+        <div class="abs4">
+            <img src="blue.jpg" alt="">
+        </div>
+        <div class="abs5">
+            <img src="back.avif" alt="">
+        </div>
+    </div>
+
+    
+    <div class="main">
+        <div class="abs1">
+            <img src="back.avif" alt="">
+        </div>
+        <div class="abs2">
+            <img src="blue.jpg" alt="">
+        </div>
+        <div class="abs3">
+            <img src="back.avif" alt="">
+        </div>
+        <div class="abs4">
+            <img src="blue.jpg" alt="">
+        </div>
+        <div class="abs5">
+            <img src="back.avif" alt="">
+        </div>
+    </div>
+
+</body>
+</html>
