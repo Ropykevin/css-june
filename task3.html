@@ -1,24 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .main {
+            background-color: skyblue;
+            height: 500px;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-right: 20px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+
+        .nav .left_nav {
+            list-style: none;
+            display: flex;
+        }
+        .lower{
+            position: relative;
+        }
+        .lower .image img {
+            width: 300px;
+        }
+        .lower .image{
+            position: absolute;
+            right: 100px;
+            top: 50px;
+        }
+        .lower .text {
+            width: 300px;
+            color: white;
+            position: absolute;
+            left: 150px;
+            top: 50px;
+        }
+    </style>
 </head>
+
 <body>
     <div class="main">
         <div class="nav">
-                navbar here
+            <ul class="left_nav">
+                <a href="">
+                    <li><i class="fa-solid fa-bars-staggered fa-xl" style="color: rgb(255, 255, 255);"></i></li>
+                </a>
+                <a href="">
+                    <li>Home</li>
+                </a>
+                <a href="">
+                    <li>Service</li>
+                </a>
+                <a href="">
+                    <li>About</li>
+                </a>
+            </ul>
+            <ul class="right_nav">
+                <a href="">
+                    <li>Contact Us</li>
+                </a>
+            </ul>
         </div>
         <div class="lower">
             <div class="text">
-                text container
+                <h2>Simple Web<br> Design</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur similique dolorum explicabo
+                    aliquam optio voluptate inventore culpa ullam.</p>
+                <button>PortFolio</button>
             </div>
             <div class="image">
-                image container
+                <img src="back.avif" alt="hero image">
             </div>
         </div>
-
     </div>
 </body>
+
 </html>
